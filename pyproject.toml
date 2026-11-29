@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "st-bic"
+version = "1.0.0"
+description = "Speculative Tri-Gram Trie with Bayesian Intent Commitment for AgentX Anticipatory Commerce"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+st-bic = "st_bic.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

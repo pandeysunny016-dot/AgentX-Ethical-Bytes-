@@ -1,0 +1,30 @@
+# ST-BIC Default Configuration
+
+[commitment]
+threshold_tau = 0.08
+min_slot_confidence = 0.70
+allow_commit_revision = false
+min_tokens_before_commit = 2
+
+[prefetch]
+candidate_trigger_threshold = 25
+top_k = 5
+max_searches_per_request = 8
+cache_capacity = 128
+async_prefetch = false
+
+[trigram]
+min_similarity = 0.52
+min_margin = 0.12
+similarity_metric = "dice"
+
+[budget]
+default_include_minimum = true
+default_include_maximum = true
+around_tolerance_ratio = 0.10
+
+[risk]
+beta_prior_alpha = 1.0
+beta_prior_beta = 3.0
+min_category_samples = 5
+use_calibrated_model = true
