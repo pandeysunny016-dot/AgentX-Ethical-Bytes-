@@ -1,0 +1,63 @@
+sku,category,colour,size,price,brand
+SHO-001,running shoes,black,9,1800,nike
+SHO-002,running shoes,black,9,2400,nike
+SHO-003,running shoes,black,8,1750,nike
+SHO-004,running shoes,black,10,1900,adidas
+SHO-005,running shoes,white,9,1850,nike
+SHO-006,running shoes,white,9,2200,adidas
+SHO-007,running shoes,blue,9,1600,puma
+SHO-008,running shoes,blue,10,2800,asics
+SHO-009,running shoes,red,8,1450,puma
+SHO-010,running shoes,grey,9,3200,asics
+SHO-011,running shoes,green,7,1950,reebok
+SHO-012,running shoes,white,8,1500,reebok
+SNK-001,sneakers,white,9,2100,nike
+SNK-002,sneakers,white,9,1900,adidas
+SNK-003,sneakers,black,9,1700,puma
+SNK-004,sneakers,black,10,2500,nike
+SNK-005,sneakers,blue,8,1650,adidas
+SNK-006,sneakers,red,9,2300,puma
+SNK-007,sneakers,grey,8,1400,reebok
+SNK-008,sneakers,green,10,1800,adidas
+FRM-001,formal shoes,black,9,2600,zara
+FRM-002,formal shoes,brown,9,2400,zara
+FRM-003,formal shoes,black,8,1950,hm
+FRM-004,formal shoes,brown,10,2900,zara
+FSH-001,formal shirt,white,m,1200,uniqlo
+FSH-002,formal shirt,blue,l,1350,uniqlo
+FSH-003,formal shirt,black,m,1450,zara
+FSH-004,formal shirt,white,l,1800,zara
+FSH-005,formal shirt,grey,s,950,hm
+CSH-001,casual shirt,blue,m,1100,levis
+CSH-002,casual shirt,green,l,1250,uniqlo
+CSH-003,casual shirt,white,m,1050,hm
+CSH-004,casual shirt,red,xl,1400,levis
+CSH-005,casual shirt,black,m,1300,zara
+TSH-001,t-shirt,black,m,650,nike
+TSH-002,t-shirt,white,l,700,adidas
+TSH-003,t-shirt,blue,m,550,puma
+TSH-004,t-shirt,red,s,500,hm
+TSH-005,t-shirt,yellow,l,600,uniqlo
+TSH-006,t-shirt,green,xl,750,nike
+JNS-001,jeans,blue,m,2200,levis
+JNS-002,jeans,black,l,2400,levis
+JNS-003,jeans,blue,l,1700,hm
+JNS-004,jeans,grey,m,1950,zara
+CHN-001,chinos,brown,m,1600,uniqlo
+CHN-002,chinos,blue,l,1750,zara
+CHN-003,chinos,green,m,1450,hm
+HOD-001,hoodie,black,l,1900,nike
+HOD-002,hoodie,grey,m,1750,adidas
+HOD-003,hoodie,blue,xl,1600,puma
+HOD-004,hoodie,green,l,1500,uniqlo
+JKT-001,jacket,black,l,3400,nike
+JKT-002,jacket,green,m,2900,wildcraft
+JKT-003,jacket,blue,xl,3100,adidas
+JKT-004,jacket,brown,l,3800,zara
+BAG-001,backpack,black,one-size,1400,wildcraft
+BAG-002,backpack,blue,one-size,1650,nike
+BAG-003,backpack,grey,one-size,1250,puma
+BAG-004,backpack,green,one-size,1850,wildcraft
+WTC-001,smartwatch,black,one-size,4500,garmin
+WTC-002,smartwatch,grey,one-size,3200,casio
+WTC-003,smartwatch,blue,one-size,3900,garmin
