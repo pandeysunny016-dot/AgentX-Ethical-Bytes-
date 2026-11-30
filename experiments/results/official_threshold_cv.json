@@ -1,0 +1,112 @@
+{
+  "k_folds": 5,
+  "sweep_full_dev": [
+    {
+      "tau": 0.01,
+      "accuracy": 1.0,
+      "wrong_commits": 0,
+      "early_share": 0.04765061094536798,
+      "wasted": 0.0,
+      "score": 42.85903665672208
+    },
+    {
+      "tau": 0.02,
+      "accuracy": 1.0,
+      "wrong_commits": 0,
+      "early_share": 0.06697530836410565,
+      "wasted": 0.0,
+      "score": 44.01851850184634
+    },
+    {
+      "tau": 0.05,
+      "accuracy": 1.0,
+      "wrong_commits": 0,
+      "early_share": 0.06987508110598364,
+      "wasted": 0.0,
+      "score": 44.192504866359016
+    },
+    {
+      "tau": 0.08,
+      "accuracy": 1.0,
+      "wrong_commits": 0,
+      "early_share": 0.0729306366615392,
+      "wasted": 0.006666666666666667,
+      "score": 44.36250486635902
+    },
+    {
+      "tau": 0.12,
+      "accuracy": 1.0,
+      "wrong_commits": 0,
+      "early_share": 0.0729306366615392,
+      "wasted": 0.006666666666666667,
+      "score": 44.36250486635902
+    },
+    {
+      "tau": 0.16,
+      "accuracy": 1.0,
+      "wrong_commits": 18,
+      "early_share": 0.13082229499809253,
+      "wasted": 0.15333333333333332,
+      "score": 41.54267103321889
+    },
+    {
+      "tau": 0.2,
+      "accuracy": 1.0,
+      "wrong_commits": 18,
+      "early_share": 0.13895774750854506,
+      "wasted": 0.18666666666666668,
+      "score": 41.96413151717937
+    },
+    {
+      "tau": 0.3,
+      "accuracy": 1.0,
+      "wrong_commits": 18,
+      "early_share": 0.15750210592790348,
+      "wasted": 0.23,
+      "score": 42.990126355674214
+    }
+  ],
+  "cross_validation": [
+    {
+      "fold": 0,
+      "selected_tau": 0.08,
+      "train_score": 44.39,
+      "heldout_score": 44.26,
+      "heldout_wrong": 0,
+      "heldout_accuracy": 1.0
+    },
+    {
+      "fold": 1,
+      "selected_tau": 0.08,
+      "train_score": 44.03,
+      "heldout_score": 45.68,
+      "heldout_wrong": 0,
+      "heldout_accuracy": 1.0
+    },
+    {
+      "fold": 2,
+      "selected_tau": 0.08,
+      "train_score": 44.09,
+      "heldout_score": 45.44,
+      "heldout_wrong": 0,
+      "heldout_accuracy": 1.0
+    },
+    {
+      "fold": 3,
+      "selected_tau": 0.08,
+      "train_score": 44.8,
+      "heldout_score": 42.6,
+      "heldout_wrong": 0,
+      "heldout_accuracy": 1.0
+    },
+    {
+      "fold": 4,
+      "selected_tau": 0.08,
+      "train_score": 44.5,
+      "heldout_score": 43.82,
+      "heldout_wrong": 0,
+      "heldout_accuracy": 1.0
+    }
+  ],
+  "mean_heldout_score": 44.36
+}
