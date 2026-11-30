@@ -1,0 +1,155 @@
+{
+  "is_synthetic_fixture": true,
+  "k_folds": 5,
+  "total_requests": 40,
+  "mean_cv_brier_score": 0.09308,
+  "reliability_diagnostics": {
+    "brier_score": 0.093,
+    "sample_count": 423,
+    "bins": [
+      {
+        "bin_range": "[0.00, 0.20]",
+        "count": 195,
+        "mean_predicted_risk": 0.0623,
+        "empirical_change_rate": 0.0051
+      },
+      {
+        "bin_range": "[0.20, 0.40]",
+        "count": 108,
+        "mean_predicted_risk": 0.2916,
+        "empirical_change_rate": 0.0926
+      },
+      {
+        "bin_range": "[0.40, 0.60]",
+        "count": 39,
+        "mean_predicted_risk": 0.5253,
+        "empirical_change_rate": 0.5128
+      },
+      {
+        "bin_range": "[0.60, 0.80]",
+        "count": 19,
+        "mean_predicted_risk": 0.7106,
+        "empirical_change_rate": 0.5789
+      },
+      {
+        "bin_range": "[0.80, 1.00]",
+        "count": 62,
+        "mean_predicted_risk": 0.9208,
+        "empirical_change_rate": 0.8226
+      }
+    ]
+  },
+  "selected_threshold_tau": 0.15,
+  "threshold_sweep": [
+    {
+      "threshold_tau": 0.03,
+      "mean_accuracy": 1.0,
+      "mean_baseline_accuracy": 1.0,
+      "total_wrong_commits_across_folds": 0,
+      "mean_words_saved": 1.85,
+      "mean_earliness_fraction": 0.1812,
+      "mean_wasted_searches": 1.15,
+      "passes_safety_gate": true
+    },
+    {
+      "threshold_tau": 0.05,
+      "mean_accuracy": 1.0,
+      "mean_baseline_accuracy": 1.0,
+      "total_wrong_commits_across_folds": 0,
+      "mean_words_saved": 1.85,
+      "mean_earliness_fraction": 0.1812,
+      "mean_wasted_searches": 1.15,
+      "passes_safety_gate": true
+    },
+    {
+      "threshold_tau": 0.08,
+      "mean_accuracy": 1.0,
+      "mean_baseline_accuracy": 1.0,
+      "total_wrong_commits_across_folds": 0,
+      "mean_words_saved": 2.125,
+      "mean_earliness_fraction": 0.2113,
+      "mean_wasted_searches": 1.15,
+      "passes_safety_gate": true
+    },
+    {
+      "threshold_tau": 0.1,
+      "mean_accuracy": 1.0,
+      "mean_baseline_accuracy": 1.0,
+      "total_wrong_commits_across_folds": 0,
+      "mean_words_saved": 2.55,
+      "mean_earliness_fraction": 0.2515,
+      "mean_wasted_searches": 1.15,
+      "passes_safety_gate": true
+    },
+    {
+      "threshold_tau": 0.12,
+      "mean_accuracy": 1.0,
+      "mean_baseline_accuracy": 1.0,
+      "total_wrong_commits_across_folds": 0,
+      "mean_words_saved": 3.1,
+      "mean_earliness_fraction": 0.3036,
+      "mean_wasted_searches": 1.15,
+      "passes_safety_gate": true
+    },
+    {
+      "threshold_tau": 0.15,
+      "mean_accuracy": 1.0,
+      "mean_baseline_accuracy": 1.0,
+      "total_wrong_commits_across_folds": 0,
+      "mean_words_saved": 3.95,
+      "mean_earliness_fraction": 0.3876,
+      "mean_wasted_searches": 1.15,
+      "passes_safety_gate": true
+    },
+    {
+      "threshold_tau": 0.18,
+      "mean_accuracy": 0.975,
+      "mean_baseline_accuracy": 1.0,
+      "total_wrong_commits_across_folds": 1,
+      "mean_words_saved": 4.8,
+      "mean_earliness_fraction": 0.4745,
+      "mean_wasted_searches": 1.1,
+      "passes_safety_gate": false
+    },
+    {
+      "threshold_tau": 0.2,
+      "mean_accuracy": 0.975,
+      "mean_baseline_accuracy": 1.0,
+      "total_wrong_commits_across_folds": 1,
+      "mean_words_saved": 5.3,
+      "mean_earliness_fraction": 0.5209,
+      "mean_wasted_searches": 1.1,
+      "passes_safety_gate": false
+    },
+    {
+      "threshold_tau": 0.25,
+      "mean_accuracy": 0.975,
+      "mean_baseline_accuracy": 1.0,
+      "total_wrong_commits_across_folds": 1,
+      "mean_words_saved": 5.975,
+      "mean_earliness_fraction": 0.5883,
+      "mean_wasted_searches": 1.1,
+      "passes_safety_gate": false
+    },
+    {
+      "threshold_tau": 0.3,
+      "mean_accuracy": 0.975,
+      "mean_baseline_accuracy": 1.0,
+      "total_wrong_commits_across_folds": 1,
+      "mean_words_saved": 6.075,
+      "mean_earliness_fraction": 0.5988,
+      "mean_wasted_searches": 1.1,
+      "passes_safety_gate": false
+    },
+    {
+      "threshold_tau": 0.4,
+      "mean_accuracy": 0.925,
+      "mean_baseline_accuracy": 1.0,
+      "total_wrong_commits_across_folds": 3,
+      "mean_words_saved": 6.075,
+      "mean_earliness_fraction": 0.5999,
+      "mean_wasted_searches": 1.0,
+      "passes_safety_gate": false
+    }
+  ]
+}

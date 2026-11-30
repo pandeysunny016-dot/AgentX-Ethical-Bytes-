@@ -1,0 +1,42 @@
+{
+  "environment": {
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "python_version": "3.12.16",
+    "processor": "arm"
+  },
+  "is_synthetic_fixture": true,
+  "catalogue_size": 62,
+  "cold_index_build_startup_ms": 2.831,
+  "cold_token_latency": {
+    "p50_ms": 0.0235,
+    "p95_ms": 0.0482,
+    "mean_ms": 0.0269
+  },
+  "warm_token_latency": {
+    "p50_ms": 0.0237,
+    "p95_ms": 0.0466,
+    "mean_ms": 0.0265
+  },
+  "stage_breakdown_warm": {
+    "parse_ms": {
+      "p50_ms": 0.0094,
+      "p95_ms": 0.0352,
+      "mean_ms": 0.0123
+    },
+    "candidates_ms": {
+      "p50_ms": 0.002,
+      "p95_ms": 0.003,
+      "mean_ms": 0.0021
+    },
+    "search_ms": {
+      "p50_ms": 0.002,
+      "p95_ms": 0.0075,
+      "mean_ms": 0.0034
+    },
+    "risk_gate_ms": {
+      "p50_ms": 0.0072,
+      "p95_ms": 0.015,
+      "mean_ms": 0.0083
+    }
+  }
+}
